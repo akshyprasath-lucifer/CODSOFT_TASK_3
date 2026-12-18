@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusGo - Bus Ticket Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🚌 BusGo</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#search">Book Tickets</a>
+            <a href="#bookings">My Bookings</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Travel Anywhere, Anytime!</h1>
+        <p>Book your bus tickets easily and comfortably.</p>
+
+        <div class="search-box" id="search">
+            <input type="text" id="from" placeholder="From">
+            <input type="text" id="to" placeholder="To">
+            <input type="date" id="date">
+            <button onclick="searchBuses()">Search Buses</button>
+        </div>
+    </section>
+
+    <section class="results">
+        <h2>Available Buses</h2>
+        <div id="bus-list">
+            <p>Search your route to find available buses.</p>
+        </div>
+    </section>
+
+    <section class="booking" id="bookings">
+        <h2>My Bookings</h2>
+        <div id="booking-list">
+            <p>Your bookings will appear here.</p>
+        </div>
+        <div id="seat-selection"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 BusGo | Cloud-Based Bus Ticket Reservation System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<script type="module" src="script.js"></script>
